@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0d151d">
+    <meta name="description" content="A little winter story, made just for you.">
+    <title>A little winter story</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/public.css">
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="ambient-aurora" aria-hidden="true"></div>
+
+    <header class="site-controls" aria-label="Experience controls">
+      <a class="wordmark" href="#opening" aria-label="Back to beginning">W<span>·</span></a>
+      <div class="control-actions">
+        <button class="sound-toggle" type="button" aria-pressed="false" aria-label="Turn background music on">
+          <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="sound-label">Sound off</span>
+        </button>
+        <span class="scene-count" aria-live="polite"><span id="current-scene">01</span><span class="count-divider">/</span>05</span>
+      </div>
+    </header>
+
+    <nav class="scene-rail" aria-label="Story chapters">
+      <a href="#opening" data-rail-scene="01" aria-label="Chapter 1: Opening" class="is-current"><span></span></a>
+      <a href="#first-message" data-rail-scene="02" aria-label="Chapter 2: A wish"><span></span></a>
+      <a href="#second-message" data-rail-scene="03" aria-label="Chapter 3: The little things"><span></span></a>
+      <a href="#thank-you" data-rail-scene="04" aria-label="Chapter 4: With gratitude"><span></span></a>
+      <a href="#ending" data-rail-scene="05" aria-label="Chapter 5: Until next time"><span></span></a>
+    </nav>
+
+    <main>
+      <!-- SCENE 01: OPENING -->
+      <section class="scene scene-opening is-active" id="opening" data-scene="01" aria-labelledby="opening-title">
+        <div class="starfield starfield-opening" aria-hidden="true"></div>
+        <div class="opening-glow" aria-hidden="true"></div>
+        <div class="opening-orbit" data-scroll-depth="0.32" aria-hidden="true">
+          <svg class="orbit-svg" viewBox="0 0 800 800" fill="none">
+            <circle cx="400" cy="400" r="382" stroke="rgba(218,192,144,0.12)" stroke-width="0.9"/>
+            <circle cx="400" cy="400" r="332" stroke="rgba(218,192,144,0.09)" stroke-width="0.8" stroke-dasharray="2 10"/>
+            <circle cx="400" cy="400" r="270" stroke="rgba(240,234,223,0.06)" stroke-width="0.75"/>
+            <path d="M400 10v16M400 774v16M10 400h16M774 400h16" stroke="rgba(218,192,144,0.28)" stroke-width="1"/>
+          </svg>
+          <span class="orbit-star orbit-star-gold"></span>
+          <i class="orbit-star orbit-star-pearl"></i>
+          <b class="orbit-star orbit-star-soft"></b>
+        </div>
+
+        <div class="hanging-ornament scene-motif" aria-hidden="true">
+          <svg viewBox="0 0 120 340" fill="none">
+            <defs>
+              <radialGradient id="bauble-glass" cx="35%" cy="30%" r="68%">
+                <stop offset="0%" stop-color="#f6ebd3" stop-opacity="0.78"/>
+                <stop offset="28%" stop-color="#cfb07d" stop-opacity="0.42"/>
+                <stop offset="72%" stop-color="#3f4c55" stop-opacity="0.3"/>
+                <stop offset="100%" stop-color="#131c24" stop-opacity="0.62"/>
+              </radialGradient>
+              <linearGradient id="bauble-cap" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#7c6648"/>
+                <stop offset="48%" stop-color="#e7cf9e"/>
+                <stop offset="100%" stop-color="#6e5a40"/>
+              </linearGradient>
+              <radialGradient id="bauble-halo" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#dfbf85" stop-opacity="0.28"/>
+                <stop offset="100%" stop-color="#dfbf85" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <line x1="60" y1="0" x2="60" y2="210" stroke="rgba(222,199,154,0.45)" stroke-width="0.9"/>
+            <circle cx="60" cy="214" r="6" stroke="#c9ab7c" stroke-width="1.2"/>
+            <rect x="49" y="218" width="22" height="12" rx="2.5" fill="url(#bauble-cap)"/>
+            <circle cx="60" cy="272" r="56" fill="url(#bauble-halo)"/>
+            <circle cx="60" cy="272" r="42" fill="url(#bauble-glass)" stroke="rgba(235,216,178,0.52)" stroke-width="1"/>
+            <path d="M36 254c4-9 12-16 21-19" stroke="rgba(255,250,238,0.58)" stroke-width="2" stroke-linecap="round"/>
+            <path d="M60 253l3.2 10.6 10.6 3.2-10.6 3.2L60 280.6l-3.2-10.6-10.6-3.2 10.6-3.2L60 253Z" fill="rgba(248,236,207,0.55)"/>
+          </svg>
+        </div>
+
+        <span class="scene-snowflake-hero" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <g stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M32 4v56M4 32h56M12.2 12.2l39.6 39.6M51.8 12.2L12.2 51.8"/>
+              <path d="M32 14l-5-5M32 14l5-5M32 50l-5 5M32 50l5 5M14 32l-5-5M14 32l-5 5M50 32l5-5M50 32l5 5"/>
+              <circle cx="32" cy="32" r="5" fill="currentColor" fill-opacity="0.25"/>
+            </g>
+          </svg>
+        </span>
+
+        <div class="opening-copy scene-copy">
+          <p class="eyebrow eyebrow-rule" data-content="openingSubtitle"></p>
+          <h1 id="opening-title"><span data-content="openingGreeting"></span><br><em data-content="recipientName"></em></h1>
+          <p class="opening-note">A small story for the brightest part of winter.</p>
+        </div>
+        <div class="opening-bottom">
+          <span class="vertical-note">A MOMENT TO KEEP</span>
+          <a class="scroll-cue" href="#first-message"><span>Scroll to begin</span><i aria-hidden="true"></i></a>
+          <span class="vertical-note vertical-note-right">EST. THIS CHRISTMAS</span>
+        </div>
+      </section>
+
+      <!-- SCENE 02: A WISH (MOON) -->
+      <section class="scene scene-first" id="first-message" data-scene="02" aria-labelledby="first-title">
+        <div class="starfield starfield-first" aria-hidden="true"></div>
+        <span class="scene-motif motif-snowflake" aria-hidden="true">
+          <svg viewBox="0 0 240 240" fill="none">
+            <g stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M120 12v216M12 120h216M43.6 43.6l152.8 152.8M196.4 43.6L43.6 196.4"/>
+              <path d="M120 42l-18-16M120 42l18-16M120 198l-18 16M120 198l18 16"/>
+              <path d="M42 120l-16-18M42 120l-16 18M198 120l16-18M198 120l16 18"/>
+              <path d="M120 76l-24-22M120 76l24-22M120 164l-24 22M120 164l24 22"/>
+              <path d="M76 120l-22-24M76 120l-22 24M164 120l22-24M164 120l22 24"/>
+              <path d="M68 68l2-24M68 68l-24 2M172 68l-2-24M172 68l24 2"/>
+              <path d="M68 172l-24-2M68 172l2 24M172 172l24-2M172 172l-2 24"/>
+              <polygon points="120,94 146,120 120,146 94,120" stroke-width="1"/>
+              <circle cx="120" cy="120" r="10"/>
+            </g>
+          </svg>
+        </span>
+
+        <div class="first-layout">
+          <div class="first-copy scene-copy reveal">
+            <p class="eyebrow" data-content="messageOneSubtitle"></p>
+            <h2 id="first-title" data-content="messageOneHeading"></h2>
+            <p class="message-body" data-content="messageOne"></p>
+          </div>
+          <div class="moon-stage reveal" data-scroll-depth="0.2">
+            <button class="moon-object float-object" type="button" aria-label="Touch the moon">
+              <span class="moon-corona"></span>
+              <span class="moon-halo"></span>
+              <span class="moon-ring" aria-hidden="true"><i></i></span>
+              <span class="moon-core"></span>
+              <span class="moon-glint" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6L12 0Z"/></svg>
+              </span>
+              <span class="moon-glint-small" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2 8 8 2-8 2-2 8-2-8-8-2 8-2 2-8Z"/></svg>
+              </span>
+            </button>
+            <span class="object-caption">A little light, wherever you are</span>
+          </div>
+        </div>
+        <span class="scene-index">01 — A WISH</span>
+      </section>
+
+      <!-- SCENE 03: THE LITTLE THINGS (KEEPSAKE FRAMES) -->
+      <section class="scene scene-second" id="second-message" data-scene="03" aria-labelledby="second-title">
+        <div class="second-glow" aria-hidden="true"></div>
+        <div class="second-visual reveal">
+          <button class="photo-frame photo-main" type="button" aria-label="Reveal a little winter light" aria-pressed="false" data-image="imageOne">
+            <span class="photo-mat">
+              <span class="photo-placeholder">
+                <svg class="placeholder-art" viewBox="0 0 320 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="art-sky-1" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#192533"/>
+                      <stop offset="52%" stop-color="#2c3d4d"/>
+                      <stop offset="100%" stop-color="#4e5d66"/>
+                    </linearGradient>
+                    <radialGradient id="art-moon-glow" cx="62%" cy="27%" r="34%">
+                      <stop offset="0%" stop-color="#f5e6c8" stop-opacity="0.72"/>
+                      <stop offset="35%" stop-color="#dcc196" stop-opacity="0.24"/>
+                      <stop offset="100%" stop-color="#dcc196" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="art-cabin-light" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="#ffd58c" stop-opacity="0.85"/>
+                      <stop offset="100%" stop-color="#ffd58c" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="320" height="400" fill="url(#art-sky-1)"/>
+                  <rect width="320" height="400" fill="url(#art-moon-glow)"/>
+                  <circle cx="52" cy="60" r="1.2" fill="#f3ebd8" opacity="0.8"/>
+                  <circle cx="110" cy="40" r="1" fill="#f3ebd8" opacity="0.65"/>
+                  <circle cx="248" cy="54" r="1.3" fill="#f3ebd8" opacity="0.75"/>
+                  <circle cx="280" cy="128" r="1" fill="#f3ebd8" opacity="0.5"/>
+                  <circle cx="88" cy="134" r="1.2" fill="#f3ebd8" opacity="0.6"/>
+                  <circle cx="198" cy="108" r="24" fill="#f1e4c9" opacity="0.92"/>
+                  <circle cx="208" cy="101" r="21" fill="#253442"/>
+                  <path d="M0 282 Q85 242 175 268 T320 256 L320 400 L0 400 Z" fill="#21303a"/>
+                  <path d="M0 308 Q110 272 225 300 T320 292 L320 400 L0 400 Z" fill="#17232c"/>
+                  <!-- Soft pines -->
+                  <path d="M44 205 L66 268 L56 268 L74 308 L14 308 L32 268 L22 268 Z" fill="#142026"/>
+                  <path d="M88 228 L104 274 L97 274 L111 312 L65 312 L79 274 L72 274 Z" fill="#1b2931"/>
+                  <path d="M270 198 L294 268 L283 268 L303 314 L237 314 L257 268 L246 268 Z" fill="#131e25"/>
+                  <!-- Warm distant cabin -->
+                  <g transform="translate(154,264)">
+                    <ellipse cx="22" cy="24" rx="28" ry="18" fill="url(#art-cabin-light)"/>
+                    <path d="M4 16 L22 4 L40 16 V34 H4 Z" fill="#171f26"/>
+                    <path d="M0 17 L22 2 L44 17" stroke="#d8cfc0" stroke-width="2" fill="none" stroke-linecap="round"/>
+                    <rect x="18" y="19" width="8" height="9" rx="0.8" fill="#f7ca7b"/>
+                    <rect x="19" y="19" width="6" height="9" fill="#ffe6b2" opacity="0.6"/>
+                  </g>
+                  <path d="M0 330 Q120 310 240 336 T320 326 L320 400 L0 400 Z" fill="#cfd6d8" opacity="0.16"/>
+                  <path d="M0 348 Q160 322 320 352 L320 400 L0 400 Z" fill="#0f171e" opacity="0.45"/>
+                  <!-- Falling snow specks -->
+                  <circle cx="38" cy="186" r="1.8" fill="#f0eadf" opacity="0.55"/>
+                  <circle cx="148" cy="166" r="1.5" fill="#f0eadf" opacity="0.48"/>
+                  <circle cx="240" cy="204" r="2" fill="#f0eadf" opacity="0.42"/>
+                  <circle cx="122" cy="244" r="1.4" fill="#f0eadf" opacity="0.5"/>
+                  <circle cx="212" cy="246" r="1.6" fill="#f0eadf" opacity="0.4"/>
+                  <circle cx="62" cy="340" r="1.8" fill="#f0eadf" opacity="0.32"/>
+                  <circle cx="255" cy="346" r="1.5" fill="#f0eadf" opacity="0.3"/>
+                </svg>
+                <span class="placeholder-label">WINTER<br>LIGHT</span>
+              </span>
+            </span>
+          </button>
+
+          <button class="photo-frame photo-small" type="button" aria-label="Reveal favorite things" aria-pressed="false" data-image="imageTwo">
+            <span class="photo-mat">
+              <span class="photo-placeholder">
+                <svg class="placeholder-art" viewBox="0 0 240 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="art-warm-2" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#2c2625"/>
+                      <stop offset="55%" stop-color="#43342c"/>
+                      <stop offset="100%" stop-color="#1e1b1d"/>
+                    </linearGradient>
+                    <radialGradient id="art-candle-glow" cx="50%" cy="44%" r="48%">
+                      <stop offset="0%" stop-color="#f5c97a" stop-opacity="0.62"/>
+                      <stop offset="48%" stop-color="#b9864d" stop-opacity="0.18"/>
+                      <stop offset="100%" stop-color="#b9864d" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="240" height="280" fill="url(#art-warm-2)"/>
+                  <rect width="240" height="280" fill="url(#art-candle-glow)"/>
+                  <!-- Pine sprigs at top -->
+                  <path d="M-8 32 Q42 42 78 14" stroke="#5c6c5e" stroke-width="1.4" fill="none" opacity="0.7"/>
+                  <path d="M248 28 Q196 42 162 12" stroke="#5c6c5e" stroke-width="1.4" fill="none" opacity="0.7"/>
+                  <!-- Warm taper candle -->
+                  <rect x="111" y="138" width="18" height="86" rx="2" fill="#e7dcc8" opacity="0.9"/>
+                  <rect x="111" y="138" width="6" height="86" fill="#fff6e6" opacity="0.3"/>
+                  <ellipse cx="120" cy="121" rx="6" ry="12" fill="#ffcf77"/>
+                  <ellipse cx="120" cy="124" rx="2.8" ry="6" fill="#fff6da"/>
+                  <line x1="120" y1="133" x2="120" y2="139" stroke="#3c2f24" stroke-width="1.4"/>
+                  <!-- Golden plate / saucer -->
+                  <ellipse cx="120" cy="226" rx="48" ry="9" fill="#6f5a44" opacity="0.7"/>
+                  <ellipse cx="120" cy="224" rx="44" ry="7" fill="#c9ab7c" opacity="0.55"/>
+                  <!-- Floating embers -->
+                  <circle cx="84" cy="96" r="1.5" fill="#f5d598" opacity="0.7"/>
+                  <circle cx="158" cy="82" r="1.8" fill="#f5d598" opacity="0.55"/>
+                  <circle cx="144" cy="146" r="1.2" fill="#f5d598" opacity="0.6"/>
+                  <circle cx="92" cy="166" r="1.3" fill="#f5d598" opacity="0.45"/>
+                </svg>
+                <span class="placeholder-label">FAVORITE<br>THINGS</span>
+              </span>
+            </span>
+          </button>
+
+          <span class="spark spark-one" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.2 8.8L23 12l-8.8 2.2L12 23l-2.2-8.8L1 12l8.8-2.2L12 1Z"/></svg>
+          </span>
+          <span class="spark spark-two" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.8 8.2L22 12l-8.2 1.8L12 22l-1.8-8.2L2 12l8.2-1.8L12 2Z"/></svg>
+          </span>
+          <span class="image-caption">THE THINGS WE KEEP</span>
+        </div>
+
+        <div class="second-copy scene-copy reveal">
+          <p class="eyebrow" data-content="messageTwoSubtitle"></p>
+          <h2 id="second-title" data-content="messageTwoHeading"></h2>
+          <p class="message-body" data-content="messageTwo"></p>
+        </div>
+        <span class="scene-index">02 — THE LITTLE THINGS</span>
+      </section>
+
+      <!-- SCENE 04: WITH GRATITUDE (WAX-SEALED LETTER) -->
+      <section class="scene scene-letter" id="thank-you" data-scene="04" aria-labelledby="letter-title">
+        <div class="letter-ambient" aria-hidden="true"></div>
+        <div class="letter-intro scene-copy reveal">
+          <p class="eyebrow" data-content="thankYouSubtitle"></p>
+          <h2 id="letter-title" data-content="thankYouHeading"></h2>
+        </div>
+
+        <button class="letter-object reveal" data-scroll-depth="0.16" type="button" aria-expanded="false" aria-label="Open your letter">
+          <span class="letter-shadow" aria-hidden="true"></span>
+          <span class="letter-back">
+            <span class="letter-liner" aria-hidden="true"></span>
+          </span>
+          <span class="letter-paper">
+            <span class="paper-heading" aria-hidden="true">A NOTE FOR YOU</span>
+            <span class="paper-flourish" aria-hidden="true"></span>
+            <span class="paper-lines" aria-hidden="true"></span>
+          </span>
+          <span class="letter-front"></span>
+          <span class="letter-flap"></span>
+          <span class="letter-seal" aria-hidden="true"><span>W</span></span>
+          <span class="letter-hint">CLICK TO OPEN</span>
+        </button>
+
+        <div class="letter-message-wrap">
+          <p class="letter-message" aria-live="polite" data-content="thankYouMessage"></p>
+        </div>
+        <span class="scene-index">03 — WITH GRATITUDE</span>
+      </section>
+
+      <!-- SCENE 05: THE ENDING (EDITORIAL TREE) -->
+      <section class="scene scene-ending" id="ending" data-scene="05" aria-labelledby="ending-title">
+        <div class="ending-stars" aria-hidden="true"></div>
+        <div class="ending-aurora" aria-hidden="true"></div>
+        <div class="final-blur" aria-hidden="true"></div>
+        <span class="ending-rising-star" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="currentColor">
+            <path d="M32 0l5.6 22.8L60 28.4l-22.4 5.6L32 56.8 26.4 34 4 28.4l22.4-5.6L32 0Z"/>
+            <path d="M32 14l2.8 11.4L46.2 28.4l-11.4 2.8L32 42.6l-2.8-11.4-11.4-2.8 11.4-3L32 14Z" fill="#fff7e2"/>
+          </svg>
+        </span>
+
+        <span class="water-ripple ripple-one" aria-hidden="true"></span>
+        <span class="water-ripple ripple-two" aria-hidden="true"></span>
+        <span class="water-drop drop-one" aria-hidden="true"></span>
+        <span class="water-drop drop-two" aria-hidden="true"></span>
+        <span class="water-drop drop-three" aria-hidden="true"></span>
+        <span class="water-drop drop-four" aria-hidden="true"></span>
+        <span class="water-drop drop-five" aria-hidden="true"></span>
+        <span class="water-drop drop-six" aria-hidden="true"></span>
+
+        <div class="ending-horizon" aria-hidden="true">
+          <svg viewBox="0 0 1440 240" preserveAspectRatio="none">
+            <path d="M0 145 Q240 90 520 128 T1060 112 T1440 138 L1440 240 L0 240 Z" fill="rgba(22,34,42,0.58)"/>
+            <path d="M0 176 Q320 134 720 162 T1440 148 L1440 240 L0 240 Z" fill="rgba(14,22,29,0.82)"/>
+            <path d="M0 176 Q320 134 720 162 T1440 148" fill="none" stroke="rgba(228,220,204,0.12)" stroke-width="1.2"/>
+          </svg>
+        </div>
+
+        <div class="tree" data-scroll-depth="0.22" aria-hidden="true">
+          <span class="tree-glow"></span>
+          <svg class="tree-svg" viewBox="0 0 440 520" fill="none">
+            <defs>
+              <linearGradient id="bough-top" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3c564a"/>
+                <stop offset="100%" stop-color="#22362e"/>
+              </linearGradient>
+              <linearGradient id="bough-mid" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#334c41"/>
+                <stop offset="100%" stop-color="#1b2d26"/>
+              </linearGradient>
+              <linearGradient id="bough-low" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#2b4238"/>
+                <stop offset="100%" stop-color="#16241f"/>
+              </linearGradient>
+              <linearGradient id="bough-base" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#23372f"/>
+                <stop offset="100%" stop-color="#111d19"/>
+              </linearGradient>
+              <linearGradient id="trunk-grad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#3b2f24"/>
+                <stop offset="50%" stop-color="#695440"/>
+                <stop offset="100%" stop-color="#2e241b"/>
+              </linearGradient>
+              <radialGradient id="topper-halo" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f7df9d" stop-opacity="0.72"/>
+                <stop offset="35%" stop-color="#d8b574" stop-opacity="0.22"/>
+                <stop offset="100%" stop-color="#d8b574" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="snow-pool" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#d9d1c2" stop-opacity="0.22"/>
+                <stop offset="60%" stop-color="#7c8f94" stop-opacity="0.08"/>
+                <stop offset="100%" stop-color="#7c8f94" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="garland-gold" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#b99762" stop-opacity="0.2"/>
+                <stop offset="50%" stop-color="#f2ddb0" stop-opacity="0.78"/>
+                <stop offset="100%" stop-color="#b99762" stop-opacity="0.2"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Soft snow base -->
+            <ellipse cx="220" cy="486" rx="168" ry="22" fill="url(#snow-pool)"/>
+            <rect x="205" y="424" width="30" height="62" rx="4" fill="url(#trunk-grad)"/>
+
+            <!-- Tier 4 (bottom widest) -->
+            <path d="M220 288 C176 346 112 406 46 436 C96 440 132 426 154 440 C184 428 202 442 220 442 C238 442 256 428 286 440 C308 426 344 440 394 436 C328 406 264 346 220 288 Z" fill="url(#bough-base)"/>
+            <!-- Tier 3 -->
+            <path d="M220 218 C182 268 128 326 72 358 C118 362 150 348 172 362 C196 350 208 364 220 364 C232 364 244 350 268 362 C290 348 322 362 368 358 C312 326 258 268 220 218 Z" fill="url(#bough-low)"/>
+            <!-- Tier 2 -->
+            <path d="M220 148 C188 192 146 244 102 276 C140 280 166 268 184 280 C202 270 211 282 220 282 C229 282 238 270 256 280 C274 268 300 280 338 276 C294 244 252 192 220 148 Z" fill="url(#bough-mid)"/>
+            <!-- Tier 1 (top) -->
+            <path d="M220 74 C198 118 166 164 134 198 C162 202 182 192 196 202 C208 194 214 204 220 204 C226 204 232 194 244 202 C258 192 278 202 306 198 C274 164 242 118 220 74 Z" fill="url(#bough-top)"/>
+
+            <!-- Frost highlights along branch tips -->
+            <path d="M138 194 Q158 188 174 195 M266 195 Q282 188 302 194" stroke="rgba(232,237,238,0.22)" stroke-width="2" stroke-linecap="round"/>
+            <path d="M108 272 Q132 264 156 272 M284 272 Q308 264 332 272" stroke="rgba(232,237,238,0.2)" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M80 353 Q112 344 140 354 M300 354 Q328 344 360 353" stroke="rgba(232,237,238,0.18)" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M56 431 Q98 421 130 432 M310 432 Q342 421 384 431" stroke="rgba(232,237,238,0.16)" stroke-width="2.4" stroke-linecap="round"/>
+
+            <!-- Draped golden garlands -->
+            <path d="M168 176 Q220 200 268 172" stroke="url(#garland-gold)" stroke-width="1.35" fill="none"/>
+            <path d="M138 250 Q220 284 300 244" stroke="url(#garland-gold)" stroke-width="1.45" fill="none"/>
+            <path d="M104 330 Q220 374 334 322" stroke="url(#garland-gold)" stroke-width="1.5" fill="none"/>
+            <path d="M78 408 Q220 454 360 400" stroke="url(#garland-gold)" stroke-width="1.5" fill="none"/>
+
+            <!-- Delicate glass baubles -->
+            <g class="tree-ornaments">
+              <circle cx="192" cy="184" r="5.5" fill="#c9ab7c" opacity="0.92"/>
+              <circle cx="190" cy="182" r="1.6" fill="#fff6e0" opacity="0.8"/>
+              <circle cx="256" cy="242" r="6.5" fill="#9a5c54" opacity="0.88"/>
+              <circle cx="254" cy="240" r="1.8" fill="#ffd9cf" opacity="0.72"/>
+              <circle cx="158" cy="264" r="6" fill="#d9c6a3" opacity="0.9"/>
+              <circle cx="156" cy="262" r="1.7" fill="#ffffff" opacity="0.75"/>
+              <circle cx="294" cy="336" r="7" fill="#c9ab7c" opacity="0.9"/>
+              <circle cx="291.5" cy="333.5" r="2" fill="#fff6e0" opacity="0.82"/>
+              <circle cx="140" cy="346" r="6.5" fill="#8f544e" opacity="0.88"/>
+              <circle cx="138" cy="344" r="1.8" fill="#ffe1d8" opacity="0.7"/>
+              <circle cx="234" cy="356" r="6" fill="#e5d6b8" opacity="0.9"/>
+              <circle cx="232" cy="354" r="1.7" fill="#ffffff" opacity="0.78"/>
+              <circle cx="110" cy="422" r="7" fill="#c9ab7c" opacity="0.88"/>
+              <circle cx="107.5" cy="419.5" r="2" fill="#fff6e0" opacity="0.8"/>
+              <circle cx="326" cy="416" r="6.5" fill="#a26259" opacity="0.86"/>
+              <circle cx="324" cy="414" r="1.8" fill="#ffe1d8" opacity="0.72"/>
+              <circle cx="192" cy="428" r="6.5" fill="#e2d1ae" opacity="0.88"/>
+              <circle cx="190" cy="426" r="1.8" fill="#ffffff" opacity="0.75"/>
+            </g>
+
+            <!-- Radiant topper star -->
+            <g class="tree-topper">
+              <circle cx="220" cy="64" r="46" fill="url(#topper-halo)"/>
+              <path d="M220 34 L224.8 55.6 L246.4 60.4 L224.8 65.2 L220 86.8 L215.2 65.2 L193.6 60.4 L215.2 55.6 Z" fill="#f3dc9e"/>
+              <path d="M220 44 L222.5 57.5 L236 60.4 L222.5 63.3 L220 76.8 L217.5 63.3 L204 60.4 L217.5 57.5 Z" fill="#fff9ea"/>
+            </g>
+          </svg>
+
+          <!-- Twinkling layered fairy lights -->
+          <span class="tree-light light-one"></span>
+          <span class="tree-light light-two"></span>
+          <span class="tree-light light-three"></span>
+          <span class="tree-light light-four"></span>
+          <span class="tree-light light-five"></span>
+          <span class="tree-light light-six"></span>
+          <span class="tree-light light-seven"></span>
+          <span class="tree-light light-eight"></span>
+          <span class="tree-light light-nine"></span>
+          <span class="tree-light light-ten"></span>
+          <span class="tree-light light-eleven"></span>
+          <span class="tree-light light-twelve"></span>
+        </div>
+
+        <div class="ending-copy scene-copy reveal">
+          <p class="eyebrow" data-content="finalSubtitle"></p>
+          <h2 id="ending-title" data-content="finalMessage"></h2>
+          <p class="ending-signoff">With love, always.</p>
+        </div>
+        <a class="back-to-top" href="#opening">Back to the beginning ↑</a>
+        <span class="scene-index">04 — UNTIL NEXT TIME</span>
+      </section>
+    </main>
+
+    <div class="snow-layer" aria-hidden="true"></div>
+    <audio id="background-audio" loop preload="none"></audio>
+    <script type="module" src="./js/public.js"></script>
+  </body>
+</html>
